@@ -9,4 +9,6 @@ kero.name,小見山桜
 seriko.alignmenttodesktop,bottom
 icon,sakura.ico
 shiori,satori.dll
-homeurl,https://lnx.flop.jp/ukgk/ghost/kmym/
+homeurl,https://raw.githubusercontent.com/lost-nd-xxx/circular_gravity_of_komiyama/main/
+metainfo,https://raw.githubusercontent.com/lost-nd-xxx/circular_gravity_of_komiyama/main/.ukagaka/
+githubrepo,https://github.com/lost-nd-xxx/circular_gravity_of_komiyama

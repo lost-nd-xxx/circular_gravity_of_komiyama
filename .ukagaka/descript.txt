@@ -1,0 +1,12 @@
+//meta info
+type,ghost
+name,Circular Gravity
+uuid,X3MeZpMQjbKfTl/bQdvWvw==
+sakura.name,小見山家
+kero.name,小見山桜
+has_terms,0
+craftman,ろすえん
+craftmanurl,https://lnx.flop.jp/
+homeurl,https://raw.githubusercontent.com/lost-nd-xxx/circular_gravity_of_komiyama/main/
+languages,Japanese
+tags,original
