@@ -1,0 +1,12 @@
+charset,Shift_JIS
+
+name,master
+type,shell
+
+sakura.balloon.alignment,none
+kero.balloon.alignment,none
+
+craftmanw,yçÏ
+craftmanurl,http://yyy.tsuchigumo.com/n/
+
+seriko.alignmenttodesktop,bottom

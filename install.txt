@@ -1,0 +1,5 @@
+charset,Shift_JIS
+type,ghost
+name,Circular Gravity
+directory,circular_gravity_of_komiyama
+refresh,0

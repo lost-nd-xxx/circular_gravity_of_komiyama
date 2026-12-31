@@ -1,0 +1,210 @@
+charset,Shift_JIS
+
+descript
+{
+	version,1
+}
+
+
+
+
+
+//花蓮
+
+surface1
+{
+	element0,base,surface0.png,0,0
+	element1,overlay,surface101.png,0,0
+}
+
+surface2
+{
+	element0,base,surface0.png,0,0
+	element1,overlay,surface102.png,0,0
+}
+
+surface3
+{
+	element0,base,surface0.png,0,0
+	element1,overlay,surface103.png,0,0
+	}
+
+surface4
+{
+	element0,base,surface0.png,0,0
+	element1,overlay,surface104.png,0,0
+}
+
+surface5
+{
+	element0,base,surface0.png,0,0
+	element1,overlay,surface105.png,0,0
+}
+
+surface6
+{
+	element0,base,surface0.png,0,0
+	element1,overlay,surface106.png,0,0
+}
+
+surface7
+{
+	element0,base,surface0.png,0,0
+	element1,overlay,surface107.png,0,0
+}
+
+surface8
+{
+	element0,base,surface0.png,0,0
+	element1,overlay,surface108.png,0,0
+}
+
+//まばたき
+surface.append0,1,2,3,6
+{
+	animation0.interval,sometimes
+	animation0.pattern0,overlayfast,2002,100,0,0
+	animation0.pattern1,overlayfast,2001,80,0,0
+	animation0.pattern2,overlayfast,-1,80,0,0
+}
+
+
+
+
+
+//すばる
+
+surface201
+{
+	element0,base,surface200.png,0,0
+	element1,overlay,surface201.png,0,0
+}
+
+surface202
+{
+	element0,base,surface200.png,0,0
+	element1,overlay,surface202.png,0,0
+}
+
+surface203
+{
+	element0,base,surface200.png,0,0
+	element1,overlay,surface203.png,0,0
+}
+
+surface204
+{
+	element0,base,surface200.png,0,0
+	element1,overlay,surface204.png,0,0
+}
+
+surface205
+{
+	element0,base,surface200.png,0,0
+	element1,overlay,surface205.png,0,0
+}
+
+surface206
+{
+	element0,base,surface200.png,0,0
+	element1,overlay,surface206.png,0,0
+}
+
+surface207
+{
+	element0,base,surface200.png,0,0
+	element1,overlay,surface207.png,0,0
+}
+
+//まばたき
+surface.append200,201
+{
+	animation0.interval,sometimes
+	animation0.pattern0,overlayfast,3002,100,0,0
+	animation0.pattern1,overlayfast,3001,80,0,0
+	animation0.pattern2,overlayfast,-1,80,0,0
+}
+
+
+
+
+
+//一樹
+
+surface1001
+{
+	element0,base,surface1000.png,0,0
+	element1,overlay,surface1101.png,0,0
+}
+
+surface1002
+{
+	element0,base,surface1000.png,0,0
+	element1,overlay,surface1102.png,0,0
+}
+
+surface1003
+{
+	element0,base,surface1000.png,0,0
+	element1,overlay,surface1103.png,0,0
+}
+
+surface1004
+{
+	element0,base,surface1000.png,0,0
+	element1,overlay,surface1104.png,0,0
+}
+
+//まばたき
+surface.append1000,1001,1004
+{
+	animation0.interval,sometimes
+	animation0.pattern0,overlayfast,4002,100,0,0
+	animation0.pattern1,overlayfast,4001,80,0,0
+	animation0.pattern2,overlayfast,-1,80,0,0
+}
+
+
+
+
+
+surface.append0-9,12
+{
+	collision0,0,0,416,205,talk
+	collision1,0,205,416,411,menu
+}
+
+surface.append200-207,13
+{
+	collision0,0,0,280,226,talk
+	collision1,0,226,280,455,menu
+}
+
+surface.append1000-1004,11
+{
+	collision0,0,0,242,237,talk
+	collision1,0,237,242,474,menu
+}
+
+
+
+
+
+sakura.cursor
+{
+	mouseup0,talk,system:arrow
+	mousedown0,talk,system:arrow
+
+	mouseup1,menu,system:arrow
+	mousedown1,menu,system:arrow
+}
+
+
+
+
+
+sakura.tooltips
+{
+	talk,クリックでトークします
+	menu,クリックでメニューを開きます
+}
