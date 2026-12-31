@@ -1,4 +1,4 @@
-charset,Shift_JIS
+charset,UTF-8
 
 name,master
 type,shell
@@ -6,7 +6,7 @@ type,shell
 sakura.balloon.alignment,none
 kero.balloon.alignment,none
 
-craftmanw,yçÏ
+craftmanw,y‰Ωú
 craftmanurl,http://yyy.tsuchigumo.com/n/
 
 seriko.alignmenttodesktop,bottom

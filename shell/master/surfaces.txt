@@ -1,4 +1,4 @@
-charset,Shift_JIS
+charset,UTF-8
 
 descript
 {
@@ -9,7 +9,7 @@ descript
 
 
 
-//‰Ô˜@
+//èŠ±è“®
 
 surface1
 {
@@ -59,7 +59,7 @@ surface8
 	element1,overlay,surface108.png,0,0
 }
 
-//‚Ü‚Î‚½‚«
+//ã¾ã°ãŸã
 surface.append0,1,2,3,6
 {
 	animation0.interval,sometimes
@@ -72,7 +72,7 @@ surface.append0,1,2,3,6
 
 
 
-//‚·‚Î‚é
+//ã™ã°ã‚‹
 
 surface201
 {
@@ -116,7 +116,7 @@ surface207
 	element1,overlay,surface207.png,0,0
 }
 
-//‚Ü‚Î‚½‚«
+//ã¾ã°ãŸã
 surface.append200,201
 {
 	animation0.interval,sometimes
@@ -129,7 +129,7 @@ surface.append200,201
 
 
 
-//ˆê÷
+//ä¸€æ¨¹
 
 surface1001
 {
@@ -155,7 +155,7 @@ surface1004
 	element1,overlay,surface1104.png,0,0
 }
 
-//‚Ü‚Î‚½‚«
+//ã¾ã°ãŸã
 surface.append1000,1001,1004
 {
 	animation0.interval,sometimes
@@ -205,6 +205,6 @@ sakura.cursor
 
 sakura.tooltips
 {
-	talk,ƒNƒŠƒbƒN‚Åƒg[ƒN‚µ‚Ü‚·
-	menu,ƒNƒŠƒbƒN‚Åƒƒjƒ…[‚ğŠJ‚«‚Ü‚·
+	talk,ã‚¯ãƒªãƒƒã‚¯ã§ãƒˆãƒ¼ã‚¯ã—ã¾ã™
+	menu,ã‚¯ãƒªãƒƒã‚¯ã§ãƒ¡ãƒ‹ãƒ¥ãƒ¼ã‚’é–‹ãã¾ã™
 }

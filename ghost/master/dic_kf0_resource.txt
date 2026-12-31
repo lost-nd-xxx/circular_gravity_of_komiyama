@@ -1,18 +1,18 @@
 
-—username
-iƒ†[ƒU–¼j
+ï¼ username
+ï¼ˆãƒ¦ãƒ¼ã‚¶åï¼‰
 
-—sakura.recommendbuttoncaption
-”z•zƒTƒCƒg
+ï¼ sakura.recommendbuttoncaption
+é…å¸ƒã‚µã‚¤ãƒˆ
 
-–sakura.recommendsites
-”z•zŒ³
+ï¼Šsakura.recommendsites
+é…å¸ƒå…ƒ
 http://lnx.flop.jp/
 
-–sakura.recommendsites
-ƒ[ƒ‹ƒtƒH[ƒ€
+ï¼Šsakura.recommendsites
+ãƒ¡ãƒ¼ãƒ«ãƒ•ã‚©ãƒ¼ãƒ 
 http://lnx.flop.jp/form/postmail.html
 
-–sakura.recommendsites
-•ÔMƒy[ƒW
+ï¼Šsakura.recommendsites
+è¿”ä¿¡ãƒšãƒ¼ã‚¸
 http://lost-nd-xxx.hateblo.jp/category/%E3%81%8A%E3%81%B8%E3%82%93%E3%81%98
